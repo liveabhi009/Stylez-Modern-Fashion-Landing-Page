@@ -70,15 +70,14 @@ Alternatively, use a development server such as **Live Server** for a better wor
 
 ![img](./ipad.png)
 
-**Tab**
 
-![img](./tab.png)
 
 **Mobile**
 
 ![img](./mobile.png)
 
 
+[live](https://liveabhi009.github.io/Stylez-Modern-Fashion-Landing-Page/)
 ---
 
 ## Customization Guide
