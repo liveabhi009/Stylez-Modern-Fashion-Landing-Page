@@ -1,128 +1,108 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Stylez</title>
-
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<script src="https://cdn.tailwindcss.com"></script>
-
-<script>
-tailwind.config = {
-  theme: {
-    extend: {
-      fontFamily: {
-        poppins: ["Poppins", "sans-serif"],
-        orbitron: ["Orbitron", "sans-serif"],
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stylez</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            poppins: ["Poppins", "sans-serif"],
+            orbitron: ["Orbitron", "sans-serif"],
+          },
+          fontSize: {
+            customheading: "3.5rem",
+            customheadingmin: "2.2rem",
+            customheadingmob: "1.5rem",
+          },
+        },
       },
-      fontSize: {
-        customheading: "3.5rem",   
-        customheadingmin: "2.2rem",
-        customheadingmob: "1.5rem",
-      },
-    },
-  },
-};
-</script>
-
+    };
+  </script>
 </head>
-
-<body class="bg-white">
-
-<main class="font-poppins xl:h-screen py-6">
-
-
-<nav class="flex justify-between items-center px-6 md:px-24">
-
-  <div class="w-20 h-10 xl:w-36 xl:h-20">
-    <img src="./logo.png" class="w-full h-full object-contain">
-  </div>
-
-  <ul class="hidden md:flex gap-10 font-orbitron font-semibold text-sm xl:text-lg">
-    <li class="cursor-pointer hover:underline">Home</li>
-    <li class="cursor-pointer hover:underline">Male</li>
-    <li class="cursor-pointer hover:underline">Female</li>
-    <li class="cursor-pointer hover:underline">FAQ</li>
-    <li class="cursor-pointer hover:underline">About</li>
-  </ul>
-
-  <div class="hidden md:flex items-center gap-3">
-    <i class="fa-solid fa-magnifying-glass text-2xl"></i>
-    <input type="text"
-      placeholder="Search"
-      class="w-32 xl:w-44 border-2 border-black rounded-md px-4 py-2 text-sm text-center">
-  </div>
-
-  <div class="md:hidden flex gap-3 text-xl">
-    <i class="fa-brands fa-github"></i>
-    <i class="fa-solid fa-bars"></i>
-  </div>
-</nav>
-<section class="px-6 md:px-16 xl:px-24 py-10 mt-10">
-<div class="grid xl:grid-cols-3 gap-10 items-center text-center">
-
-  <div class="flex justify-center">
-    <div class="relative w-72 h-80 md:w-64 md:h-72 xl:w-[420px] xl:h-[420px]">
-
-      <img src="./Image.png"
-      class="absolute top-0 left-1/2 -translate-x-1/2 z-40 w-56 md:w-64 xl:w-80">
-
-      <img src="./squares.png"
-      class="hidden md:block absolute w-60 h-60 xl:w-96 xl:h-96 top-24 left-12">
-
-    </div>
-  </div>
-
-  <div class="xl:col-span-2 relative flex items-center justify-center">
-
-    <img src="./globe.png"
-    class="hidden xl:block w-20 h-20 absolute -top-6 left-72">
-    <img src="./star.png"
-    class="hidden xl:block w-20 h-20 absolute top-6 right-56 ">
-    <div class="mt-10 md:mt-20 xl:mt-32">
-
-      <h2 class="font-orbitron font-bold text-customheadingmob md:text-customheadingmin xl:text-customheading mb-6">
-        What's Trend in 2026?
-      </h2>
-
-      <p class="text-gray-500 text-sm xl:text-base mb-8 px-6 md:px-16">
-       Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla consequatur eligendi nemo cumque maiores. Dignissimos natus ex mollitia aspernatur tenetur earum, nesciunt obcaecati, quidem recusandae commodi similique hic, ullam aut amet odit itaque tempore. Qui.
-      </p>
-      <div class="flex flex-wrap justify-center gap-4 mb-8 font-orbitron text-sm xl:text-base">
-
-        <input type="email" 
-          placeholder="Email Address" 
-          class="border-2 border-black text-black px-5 py-2 rounded-md text-center w-48">
-
-        <button class="bg-black text-white px-6 py-2 rounded-md hover:scale-105 transition">
-          JOIN NOW
-        </button>
-
+<body class="bg-white font-poppins">
+  <main class="xl:h-screen py-6">
+    <header>
+      <nav class="flex items-center justify-between px-6 md:px-24">
+        <div class="w-20 h-10 xl:w-36 xl:h-20">
+          <img src="./logo.png" alt="Logo" class="w-full h-full object-contain">
+        </div>
+        <ul class="hidden md:flex gap-10 font-orbitron font-semibold text-sm xl:text-lg">
+          <li class="cursor-pointer hover:underline">Home</li>
+          <li class="cursor-pointer hover:underline">Male</li>
+          <li class="cursor-pointer hover:underline">Female</li>
+          <li class="cursor-pointer hover:underline">FAQ</li>
+          <li class="cursor-pointer hover:underline">About</li>
+        </ul>
+        <div class="hidden md:flex items-center gap-3">
+          <i class="fa-solid fa-magnifying-glass text-2xl"></i>
+          <input
+            type="text"
+            placeholder="Search"
+            class="w-32 xl:w-44 px-4 py-2 text-sm text-center border-2 border-black rounded-md">
+        </div>
+        <div class="md:hidden flex items-center gap-3 text-xl">
+          <i class="fa-brands fa-github"></i>
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </nav>
+    </header>
+    <section class="px-6 md:px-16 xl:px-24 py-10 mt-10">
+      <div class="grid xl:grid-cols-3 gap-10 items-center text-center">
+        <div class="flex justify-center">
+          <div class="relative w-72 h-80 md:w-64 md:h-72 xl:w-[420px] xl:h-[420px]">
+            <img 
+              src="./Image.png" alt=""class="absolute top-0 left-1/2 -translate-x-1/2 z-40 w-56 md:w-64 xl:w-80">
+            <img 
+              src="./squares.png" alt=""class="hidden md:block absolute top-24 left-14 w-60 h-60 xl:w-96 xl:h-96">
+          </div>
+        </div>
+        <div class="xl:col-span-2 relative flex items-center justify-center">
+          <img 
+            src="./globe.png" 
+            alt="Globe"
+            class="hidden xl:block absolute -top-6 left-72 w-20 h-20">
+          <img 
+            src="./star.png" 
+            alt="Star"
+            class="hidden xl:block absolute top-6 right-56 w-20 h-20">
+          <div class="mt-10 md:mt-20 xl:mt-32">
+            <h2 class="font-orbitron font-bold mb-6 
+              text-customheadingmob 
+              md:text-customheadingmin 
+              xl:text-customheading">
+              What's Trend in 2026?
+            </h2>
+            <p class="text-gray-500 text-sm xl:text-base mb-8 px-6 md:px-16">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla consequatur eligendi nemo cumque maiores. 
+              Dignissimos natus ex mollitia aspernatur tenetur earum, nesciunt obcaecati, quidem recusandae commodi 
+              similique hic, ullam aut amet odit itaque tempore. Qui.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 mb-8 font-orbitron text-sm xl:text-base">
+              <input 
+                type="email"
+                placeholder="Email Address"
+                class="w-48 px-5 py-2 text-center border-2 border-black rounded-md">
+              <button class="px-6 py-2 bg-black text-white rounded-md transition hover:scale-105">
+                JOIN NOW
+              </button>
+            </div>
+            <h4 class="text-gray-500 text-sm mb-4">Contact us</h4>
+            <div class="flex justify-center gap-4">
+              <img src="./Group.png" alt="icon" class="w-10 h-10 xl:w-12 xl:h-12">
+              <img src="./Group (1).png" alt="icon" class="w-10 h-10 xl:w-12 xl:h-12">
+              <img src="./Group (2).png" alt="icon" class="w-10 h-10 xl:w-12 xl:h-12">
+              <img src="./Group (3).png" alt="icon" class="w-10 h-10 xl:w-12 xl:h-12">
+            </div>
+          </div>
+        </div>
       </div>
-
-      <h4 class="text-gray-500 text-sm mb-4">Contact us</h4>
-
-      <div class="flex justify-center gap-4">
-
-        <img src="./Group.png" class="w-10 h-10 xl:w-12 xl:h-12">
-        <img src="./Group (1).png" class="w-10 h-10 xl:w-12 xl:h-12">
-        <img src="./Group (2).png" class="w-10 h-10 xl:w-12 xl:h-12">
-        <img src="./Group (3).png" class="w-10 h-10 xl:w-12 xl:h-12">
-
-      </div>
-
-    </div>
-  </div>
-
-</div>
-
-</section>
-
-</main>
-
+    </section>
+  </main>
 </body>
 </html>
